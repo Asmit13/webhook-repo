@@ -12,4 +12,5 @@ def create_app():
     # registering all the blueprints
     app.register_blueprint(webhook)
     
+    handler = app
     return app
