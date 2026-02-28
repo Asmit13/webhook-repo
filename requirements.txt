@@ -3,3 +3,13 @@ Flask-Cors
 Flask-Login
 Flask-PyMongo
 pymongo
+blinker==1.9.0
+certifi==2026.2.25
+click==8.3.1
+dnspython==2.8.0
+dotenv==0.9.9
+itsdangerous==2.2.0
+Jinja2==3.1.6
+MarkupSafe==3.0.3
+python-dotenv==1.2.1
+Werkzeug==3.1.6
